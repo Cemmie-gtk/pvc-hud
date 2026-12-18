@@ -44,7 +44,7 @@
 		"xpos"										"cs-0.4"
 		"ypos"										"r120"
 		"zpos"										"2"
-		"wide"										"80"
+		"wide"										"50"
 		"tall"										"2"				
 		"autoResize"								"0"
 		"pinCorner"									"0"
@@ -53,7 +53,7 @@
 		"textAlignment"								"center"
 		"dulltext"									"0"
 		"brighttext"								"0"
-		"bgcolor_override"							"0 0 0 50"
+		"bgcolor_override"							"0 0 0 0"
 	}				
 		
 	"PipesPresentPanel"

@@ -4,7 +4,7 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"HudPlayerHealth"
-		"xpos"										"c-170"
+		"xpos"										"cs-0.67"
 		"xpos_minmode"								"c-170"
 		"ypos"										"c40"
 		"ypos_minmode"								"c40"
