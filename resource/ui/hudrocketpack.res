@@ -1,4 +1,3 @@
-#base "huditemeffectmeter.res"
 "resource/ui/hudrocketpack.res"
 {
 	HudItemEffectMeter
@@ -6,9 +5,9 @@
 		"fieldName"									"HudItemEffectMeter"
 		"visible"									"1"
 		"enabled"									"1"
-		"xpos"										"c-69"
-		"ypos"										"c172"	
-		"wide"										"500"
+		"xpos"										"cs-0.5+5.8"
+		"ypos"										"r120"	
+		"wide"										"90"
 		"tall"										"500"
 	}
 
@@ -74,10 +73,10 @@
 		"ControlName"								"ContinuousProgressBar"
 		"fieldName"									"ItemEffectMeter2"
 		"font"										"Default"
-		"xpos"										"71"
+		"xpos"										"41"
 		"ypos"										"0"
 		"zpos"										"2"
-		"wide"										"39"
+		"wide"										"41"
 		"tall"										"2"				
 		"autoResize"								"0"
 		"pinCorner"									"0"
@@ -88,6 +87,22 @@
 		"brighttext"								"0"
 		"fgcolor"									"255 255 255 255"
 	}
+		"BeigeShader"
+	{
+		"controlName"								"ImagePanel"	
+		"fieldName"									"BeigeShader"
+		"xpos"	"0"	
+		"ypos"	"0"	
+		"zpos"	"3"	
+		"wide"	"84"	
+		"tall"	"2"
+		"visible"	"1"	
+		"enabled"	"1"	
+		"image"	"replay/thumbnails/mod2"	
+		"scaleImage"	"1"
+		"pin_to_sibling"	"HudItemEffectMeter"
+	}	
+
 	
 	
 	
